@@ -71,11 +71,11 @@ const copyToClipboard = (text) => {
 // EInvoiceAuth Component
 const EInvoiceAuth = ({ setAuthToken, setDecryptedSek, setClientId, setClientSecret, setGstin, setUsername }) => {
   // Input fields
-  const [clientId, setLocalClientId] = useState('');
-  const [clientSecret, setLocalClientSecret] = useState('');
-  const [gstin, setLocalGstin] = useState('');
-  const [username, setLocalUsername] = useState('');
-  const [password, setPassword] = useState('');
+  const [clientId, setLocalClientId] = useState('UFf6Ra1Iy5CcsjuKNE1n3KBjIWSpOUdH');
+  const [clientSecret, setLocalClientSecret] = useState('w3Hl7rf64Es2CxG+zyEAoXxHvjmkVnrB');
+  const [gstin, setLocalGstin] = useState('36AALCC6633K004');
+  const [username, setLocalUsername] = useState('pasha');
+  const [password, setPassword] = useState('Pasha@123');
   const [eInvoicePublicKey, setEInvoicePublicKey] = useState('');
   const [forceRefreshAccessToken, setForceRefreshAccessToken] = useState(false);
 
